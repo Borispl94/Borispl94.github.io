@@ -29,6 +29,9 @@ window.PROFIL = {
 
   cv: {
     fichier: "assets/docs/CV_Boris_Paly.pdf",
+    fichiers: [
+      { libelle: "Stage — français", fichier: "assets/docs/CV_Boris_Paly.pdf", apercu: true },
+    ],
     miseAJour: "novembre 2026",
   },
 
