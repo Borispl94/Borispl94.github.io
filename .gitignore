@@ -4,3 +4,8 @@
 .claude/
 .playwright-mcp/
 CLAUDE.md
+
+# Worker du chatbot (secrets locaux et fichiers générés)
+.dev.vars
+.wrangler/
+worker/node_modules/

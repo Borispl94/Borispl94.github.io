@@ -1,0 +1,30 @@
+# Configuration du Worker du chatbot. Aucun secret ici :
+# GROQ_API_KEY et ADMIN_PASSWORD se définissent avec `npx wrangler secret put`.
+name = "portfolio-chatbot"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+# Espace KV : infos complémentaires, questions sans réponse, compteurs anti-abus.
+# Remplace l'id par celui affiché par : npx wrangler kv namespace create CHATBOT_KV
+[[kv_namespaces]]
+binding = "CHATBOT_KV"
+id = "1dcb2a3acdfc43bba8085ff93ac17e2f"
+
+[vars]
+# Modèle Groq (voir console.groq.com/docs/models). Pour un modèle sans
+# raisonnement (ex. llama-3.1-8b-instant), vide REASONING_EFFORT : "".
+GROQ_MODEL = "openai/gpt-oss-20b"
+REASONING_EFFORT = "low"
+# Site d'où sont lus data/profil.js et data/projets.js
+SITE_URL = "https://borispl94.github.io/"
+# Origines autorisées à appeler /api/chat (séparées par des virgules)
+ALLOWED_ORIGINS = "https://borispl94.github.io"
+# Garde-fous
+MAX_QUESTION_CHARS = "500"
+MAX_HISTORY = "6"
+MAX_TOKENS = "600"
+RATE_LIMIT_PER_HOUR = "20"
+DAILY_CAP = "300"
+
+[observability]
+enabled = true

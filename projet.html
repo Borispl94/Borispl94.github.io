@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/chatbot.css">
 </head>
 <body data-page="projet">
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -40,5 +41,7 @@
   <script src="data/profil.js"></script>
   <script src="data/projets.js"></script>
   <script src="assets/js/app.js"></script>
+  <!-- Chatbot : data-api = URL du Worker Cloudflare (vide = widget masqué) -->
+  <script src="assets/js/chatbot.js" data-api="https://portfolio-chatbot.borispaly.workers.dev" defer></script>
 </body>
 </html>
